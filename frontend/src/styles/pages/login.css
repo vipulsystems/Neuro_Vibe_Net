@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Soft emotional-friendly background */
+.neuro-bg {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #d9e8ff, #e4d8ff, #f5ecff);
+  overflow: hidden;
+}
+
+/* Particle overlay stays but lowered opacity */
+canvas#particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.35;
+}
+
+/* Glass Morphic Card */
+.login-holo-container {
+  z-index: 10;
+  width: 550px;
+  padding: 52px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(26px);
+  border: 2px solid rgba(133, 117, 255, 0.33);
+  box-shadow: 0 0 55px rgba(123, 93, 255, 0.28);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: floatSmooth 6s ease-in-out infinite alternate;
+}
+
+@keyframes floatSmooth {
+  from { transform: translate(-50%, -48%); }
+  to { transform: translate(-50%, -52%); }
+}
+
+/* App brand title same as Home theme */
+.logo-reveal {
+  font-size: 3rem;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 4px;
+  background: linear-gradient(90deg, #4d3cff, #8c75ff, #00d4ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.tagline {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #4d3cff;
+  opacity: 0.75;
+  margin-bottom: 38px;
+}
+
+/* Inputs */
+.input-field {
+  width: 100%;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 18px 4px;
+  background: transparent;
+  border-bottom: 2px solid rgba(113, 93, 255, 0.45);
+  font-size: 1.1rem;
+  color: #3f357b;
+  transition: 0.3s;
+  caret-color: #7b63ff;
+}
+
+.input-field label {
+  position: absolute;
+  left: 0;
+  top: 18px;
+  font-size: 1rem;
+  color: #7c69ff9b;
+  pointer-events: none;
+  transition: 0.25s;
+}
+
+.input-field input:focus + label,
+.input-field input:not(:placeholder-shown) + label {
+  top: -10px;
+  font-size: 0.8rem;
+  color: #4d3cff;
+}
+
+.input-field input:focus {
+  outline: none !important;
+  border: none !important;
+  border-bottom: 2px solid #4d3cff !important;
+}
+
+
+/* Button – matches CTA in Home */
+.neon-btn {
+  width: 100%;
+  padding: 17px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #6d5bff, #b08eff);
+  border: none;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: white;
+  letter-spacing: 0.8px;
+  transition: 0.25s;
+  box-shadow: 0 0 20px rgba(147, 118, 255, 0.32);
+}
+
+.neon-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 32px rgba(147, 118, 255, 0.6);
+}
+
+/* Register link */
+.register-text {
+  margin-top: 28px;
+  text-align: center;
+  color: #453e82;
+}
+
+.register-text span {
+  color: #6d5bff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.register-text span:hover {
+  text-decoration: underline;
+}

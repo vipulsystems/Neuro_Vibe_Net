@@ -1,0 +1,55 @@
+.recommend-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.recommend-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.recommend-section {
+  background: #f9fafb;
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  border-left: 5px solid #6366f1;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.04);
+}
+
+.recommend-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.icon-do {
+  color: #10b981;
+}
+.icon-dont {
+  color: #ef4444;
+}
+
+.recommend-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.recommend-item {
+  font-size: 0.92rem;
+  padding: 0.35rem 0;
+  line-height: 1.35;
+}
+
+.recommend-item.do {
+  color: #065f46;
+}
+
+.recommend-item.dont {
+  color: #7f1d1d;
+}

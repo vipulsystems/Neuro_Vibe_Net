@@ -1,0 +1,55 @@
+# ==========================================
+# NeuroVibeNet Master GitIgnore File
+# ==========================================
+
+# --- Python & Backend Junk ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/tfenv/
+tfenv/
+.venv/
+venv/
+ENV/
+env/
+instance/
+.pytest_cache/
+.htmlcov/
+htmlcov/
+
+# --- Frontend Junk (Node/Vite) ---
+frontend/node_modules/
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# --- IDEs and Text Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# --- Operating System Files ---
+DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
+
+# --- Environment Variables (Security) ---
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# --- Optional: Heavy Dataset Files (Uncomment if you don't want to upload raw data) ---
+backend/data/raw/
+backend/uploads/
